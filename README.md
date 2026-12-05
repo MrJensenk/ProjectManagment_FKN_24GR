@@ -31,8 +31,8 @@
 |------|--------|
 | Фаза 1. Выбор концепции проекта | ![Фаза 1: завершена](https://img.shields.io/badge/%D0%A4%D0%B0%D0%B7%D0%B0_1-%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B0-brightgreen?style=for-the-badge) |
 | Фаза 2. Распределение работы | ![Фаза 2: завершена](https://img.shields.io/badge/%D0%A4%D0%B0%D0%B7%D0%B0_2-%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B0-brightgreen?style=for-the-badge) |
-| Фаза 3. Оценка проекта | ![Фаза 3: в работе](https://img.shields.io/badge/%D0%A4%D0%B0%D0%B7%D0%B0_3-%D0%B2_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-orange?style=for-the-badge) |
-| Фаза 4. Прогнозирование | ![Фаза 4: не начата](https://img.shields.io/badge/%D0%A4%D0%B0%D0%B7%D0%B0_4-%D0%BD%D0%B5_%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%B0-lightgrey?style=for-the-badge) |
+| Фаза 3. Оценка проекта | ![Фаза 3: завершена](https://img.shields.io/badge/%D0%A4%D0%B0%D0%B7%D0%B0_2-%D0%B7%D0%B0%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%B0-brightgreen?style=for-the-badge) |
+| Фаза 4. Прогнозирование | ![Фаза 4: в работе](https://img.shields.io/badge/%D0%A4%D0%B0%D0%B7%D0%B0_3-%D0%B2_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B5-orange?style=for-the-badge) |
 | Фаза 5. Планирование | ![Фаза 5: не начата](https://img.shields.io/badge/%D0%A4%D0%B0%D0%B7%D0%B0_5-%D0%BD%D0%B5_%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%B0-lightgrey?style=for-the-badge) |
 
 <details>
@@ -75,13 +75,17 @@
 
 </details>
 
-### 🟠 Фаза 3: в работе
+ ✅ Фаза 3: завершна</b> — нажмите, чтобы развернуть итоги</summary> 
 
 #### ✅ Сделано
 - задачи фазы 3 распределены между участниками по итогам фазы 2.
+- расчет UCP, Cosmic FP, Экспертное оценивание по Delphi
+- Выставление экспертных оценок по трудозатратам, окончательный расчет времени на задачи фазы 3
+- Сравнение методов
 
-#### 🔄 В работе
-- разбор метода Use Case Points (UCP);
-- разбор метода COSMIC Function Points (CFP);
-- разбор метода Delphi для экспертного оценивания;
-- описание Use Cases.
+
+
+#### 🔄 Фаза 4: В работе
+- Составление задач для фазы 5.
+- Изучить метод Монте-Карло
+- Изучить предоставленные эвристики
